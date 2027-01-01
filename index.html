@@ -1,40 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>user name and domain</title>
-  <link rel="stylesheet" href="css/bootstrap.min.css">
-  <link rel="stylesheet" href="/css/style.css">
-</head>
-<body>
-  
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Email splitter</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="page__head">
+        <h1>Email splitter</h1>
+        <p>
+          Paste an address and it splits into the part before the <code>@</code> and the domain
+          after it. If the address is malformed it says what is wrong instead of guessing.
+        </p>
+      </header>
 
+      <div class="card">
+        <label for="email">Email</label>
+        <input
+          type="text"
+          id="email"
+          class="form-control"
+          placeholder="ex@ex.com"
+          autocomplete="off"
+          spellcheck="false"
+        />
 
+        <div class="row g-2">
+          <div class="col-sm-6">
+            <label for="name">Name part</label>
+            <input type="text" id="name" class="form-control" readonly />
+          </div>
+          <div class="col-sm-6">
+            <label for="domain">Domain</label>
+            <input type="text" id="domain" class="form-control" readonly />
+          </div>
+        </div>
 
-  <div class="w-50 m-auto py-5">
-    <label for="email" class="">
-      email : 
-    </label>
-    <input placeholder="ex@ex.com" type="text" class="form-control my-2" id="email">
-    <label for="name" class="">
-      name : 
-    </label>
-    <input placeholder="ex" type="text"class="form-control my-2" id="name">
-    <label for="domain" class="">
-      domain : 
-    </label>
-    <input placeholder="ex.com" type="text"class="form-control my-2" id="domain"> 
-    <button class="btn btn-info" id="add">Add</button>
-    <button class="btn btn-info" id="clean">Clean</button>
-  </div>
+        <div class="actions">
+          <button class="btn btn-primary" id="add" type="button">Split</button>
+          <button class="btn btn-outline-secondary" id="clean" type="button">Clear</button>
+        </div>
 
+        <p class="message" id="message" role="status" aria-live="polite"></p>
+      </div>
 
+      <section class="results">
+        <h2>Split so far</h2>
+        <p class="empty" id="empty">Nothing yet. Split an address above.</p>
+        <ul class="list" id="list"></ul>
+      </section>
+    </main>
 
-
-
-  <script src="js/bootstrap.bundle.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/main.js"></script>
-</body>
+    <script type="module" src="js/main.js"></script>
+  </body>
 </html>

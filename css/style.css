@@ -1,0 +1,158 @@
+:root {
+  --ink: #16151a;
+  --muted: #6b6a75;
+  --line: #e5e2dc;
+  --paper: #fbfaf7;
+  --accent: #4f46e5;
+}
+
+body {
+  margin: 0;
+  padding: 48px 20px 64px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.page__head h1 {
+  margin: 0 0 8px;
+  font-size: 1.8rem;
+  letter-spacing: -0.02em;
+}
+
+.page__head p {
+  margin: 0 0 28px;
+  color: var(--muted);
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.9em;
+  background: #f1efea;
+  padding: 0.1em 0.35em;
+  border-radius: 5px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.card label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin: 0 0 6px;
+}
+
+.card .form-control {
+  margin-bottom: 14px;
+  border-color: var(--line);
+  font-size: 0.95rem;
+}
+
+.card .form-control:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+.card .form-control[readonly] {
+  background: #f8f7f4;
+  color: var(--ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.9rem;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.btn {
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 8px 18px;
+  border-radius: 9px;
+}
+
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.btn-primary:hover {
+  background: #3f37c9;
+  border-color: #3f37c9;
+}
+
+.message {
+  min-height: 1.4em;
+  margin: 14px 0 0;
+  font-size: 0.88rem;
+}
+
+.message--error {
+  color: #b42318;
+}
+
+.message--ok {
+  color: #067647;
+}
+
+.results {
+  margin-top: 32px;
+}
+
+.results h2 {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin: 0 0 10px;
+}
+
+.empty {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.entry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.entry__address {
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.entry__parts {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.8rem;
+  color: var(--muted);
+}

@@ -1,0 +1,12 @@
+{
+  "name": "my-projects",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small email splitter: paste an address, get the name part and the domain, with the validation rules explained when it fails.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "author": "Mhmd Hamdy",
+  "license": "MIT"
+}
